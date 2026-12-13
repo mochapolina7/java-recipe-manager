@@ -1,51 +1,121 @@
 # Java Recipe Manager
 
-A Java-based recipe management application developed as an academic project at San Diego Miramar College.
+A desktop recipe management application built with Java and Swing, demonstrating object-oriented software development, event-driven programming, and local data persistence.
 
 ## Project Overview
 
-The Recipe Manager combines my academic background in Nutritional Science with my interest in software development. The project explores how object-oriented programming can be applied to a practical, nutrition-related application.
+Developed as an academic project at San Diego Miramar College, this application combines my background in Nutritional Science with practical software engineering.
 
-## Key Features
+The application allows users to organize, view, add, remove, save, and load recipes through a graphical desktop interface.
 
+## Features
+
+- Interactive graphical user interface built with Java Swing
 - Recipe and ingredient management
-- Recipe categorization
-- Main course and dessert recipe classes
-- Graphical user interface (GUI)
-- Modular, object-oriented application structure
+- Main course and dessert recipe categories
+- Display of ingredients, cooking times, and preparation instructions
+- Addition and removal of recipe entries
+- Case-insensitive recipe lookup
+- Local data persistence using text files
+- Saving and loading recipe collections
+- Basic input validation and exception handling
+- Preloaded example recipes
 
 ## Technologies
 
-- Java
-- Object-Oriented Programming (OOP)
-- Graphical User Interface (GUI)
+- Java 21
+- Java Swing
+- Java AWT
+- Java Collections Framework
+- File I/O
+- Eclipse IDE
+- Git and GitHub
 
-## Project Structure
+## Object-Oriented Programming Concepts
 
-| File | Purpose |
+The application demonstrates:
+
+- Encapsulation through private attributes and accessor methods
+- Inheritance through specialized recipe subclasses
+- Abstraction through an abstract Recipe superclass
+- Polymorphism through shared Recipe references
+- Composition through relationships between application objects
+- Event-driven programming through graphical interface listeners
+
+## Project Architecture
+
+| File | Responsibility |
 | --- | --- |
-| Recipe.java | Recipe model |
-| Ingredient.java | Ingredient model |
-| DessertRecipe.java | Dessert recipe class |
-| MainCourseRecipe.java | Main course recipe class |
-| RecipeBook.java | Recipe organization |
-| RecipeManager.java | Recipe management |
-| RecipeGUI.java | Graphical user interface |
-| RecipeApp.java | Application class |
+| Recipe.java | Abstract superclass representing recipe data |
+| Ingredient.java | Ingredient names and quantities |
+| DessertRecipe.java | Specialized dessert recipe class |
+| MainCourseRecipe.java | Specialized main course recipe class |
+| RecipeBook.java | Collection management and recipe lookup |
+| RecipeManager.java | Application logic and recipe management |
+| RecipeGUI.java | Swing graphical user interface and file operations |
+| RecipeApp.java | Application entry point and example data |
 
-## Learning Objectives
+## Getting Started
 
-- Apply object-oriented programming principles.
-- Develop a multi-class Java application.
-- Organize code into reusable components.
-- Develop a graphical user interface.
-- Apply programming concepts to a real-world use case.
+### Requirements
 
-## Academic Background
+- Java Development Kit (JDK) 21
+- A graphical desktop environment
 
-Developed during my studies at San Diego Miramar College.
+No external libraries are required.
 
-This project represents an early milestone in my software development journey, connecting my background in health and nutrition with computer science.
+### Compile and Run
+
+Clone the repository:
+
+```bash
+git clone https://github.com/mochapolina7/java-recipe-manager.git
+cd java-recipe-manager
+```
+
+Compile the source files:
+
+```bash
+javac *.java
+```
+
+Launch the application:
+
+```bash
+java RecipeApp
+```
+
+## Data Persistence
+
+Recipes can be saved locally to a `recipes.txt` file and loaded again through the graphical interface.
+
+The application uses Java PrintWriter and Scanner for file-based storage and retrieval.
+
+## Current Limitations
+
+- Newly added recipes use placeholder ingredients, instructions, and cooking times.
+- Storage is file-based rather than database-driven.
+- The current interface does not support full recipe editing.
+
+## Future Improvements
+
+- Complete recipe creation and editing forms
+- Search and filtering within the graphical interface
+- Improved input validation
+- Database integration
+- Automated unit testing
+- Enhanced user interface design
+
+## Academic Context
+
+This project was developed as part of my Java programming coursework at San Diego Miramar College.
+
+It represents an early milestone in my software engineering journey and demonstrates the practical application of computer science to a nutrition-related use case.
+
+## Reference
+
+Morelli, R., & Walde, R. (2016).
+Java, Java, Java: Object-Oriented Problem Solving.
 
 ## Author
 
@@ -53,4 +123,4 @@ This project represents an early milestone in my software development journey, c
 
 Applied Computer Science Student | Purdue Global
 
-Interests: Healthcare Technology, FemTech, Data Science, and Artificial Intelligence.
+Professional interests: Healthcare Technology, FemTech, Data Science, Artificial Intelligence, and Software Engineering.
